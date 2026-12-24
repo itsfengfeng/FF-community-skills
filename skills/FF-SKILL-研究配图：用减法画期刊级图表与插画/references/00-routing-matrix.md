@@ -26,8 +26,15 @@
 
 ## 3. Nano Banana 3 直出中文防翻车铁律
 
-1. **精炼不丢核（建议 ≤ 80 汉字）**：先保住关键实体名、硬数字、来源语种与支撑原意的核心例词；在此前提下再压短多余修饰，**严禁为了死卡字数把关键信息砍成空壳**。
-2. **逐字锁死**：在英文提示词里单开一段 `Exact Simplified Chinese text to render VERBATIM (no extra gibberish, no garbled characters)`，按位置（顶部标题 / 左栏 / 中间 / 右栏 / 底部）列清每一句中文。
-3. **每次必用 `read_file` 逐字验收**：重点查形近字、数字、单位和柱长比例；发现单个错字时，用 `ImagePaths` 传入原图定向微调修正，不要整张重画。
-4. **遇 `HTTP 503 UNAVAILABLE`**：等待 **10～20 秒**退避重试，最多 **2～3 次**；禁止未经允许偷换成简陋 SVG。
-5. **宽表格例外**：Telegram 中超过 3 列的宽表格仍可用无头浏览器渲染成清晰表格图，避免客户端横向裁断。
+1. **严禁退化成纯文字块海报**：本技能 7 大流派**没有“文字海报”模式**。写 Brief 时必须写明该流派的真实视觉/空间结构（物理隐喻插画、二色网点小人、解剖剖面、直角树枝、十字坐标轴或圆与矢印）；禁止在 Brief 里写 `pure typographic diagram` 或 `zero illustration clutter`。强隐喻/人物冲突题材禁止硬塞进 `02`，优先选 `03` 或 `05`。
+2. **精炼不丢核（建议 ≤ 80 汉字）**：先保住关键实体名、硬数字、来源语种与支撑原意的核心例词；在此前提下再压短多余修饰，**严禁为了死卡字数把关键信息砍成空壳**。
+3. **逐字锁死**：在英文提示词里单开一段 `Exact Simplified Chinese text to render VERBATIM (no extra gibberish, no garbled characters)`，按位置（顶部标题 / 左栏 / 中间 / 右栏 / 底部）列清每一句中文。
+4. **每次必用 `read_file` 逐字验收**：重点查形近字、数字、单位和柱长比例；发现单个错字时，用 `ImagePaths` 传入原图定向微调修正，不要整张重画。
+5. **遇 `HTTP 503 UNAVAILABLE`**：等待 **10～20 秒**退避重试，最多 **2～3 次**；禁止未经允许偷换成简陋 SVG。
+6. **宽表格例外**：Telegram 中超过 3 列的宽表格仍可用无头浏览器渲染成清晰表格图，避免客户端横向裁断。
+
+## 4. 认知减负理论依据（一手文献）
+
+- **Edward R. Tufte (1983)**, *The Visual Display of Quantitative Information*：提出**数据墨水比（Data-Ink Ratio）**与反 **Chartjunk（图表垃圾）**原则——凡删掉后不丢信息的墨水与装饰一律擦除。
+- **John Sweller (1988, 1998) & Chandler & Sweller (1992)**：认知负荷理论（*Cognitive Science*, 12(2), 257–285; *Educational Psychology Review*, 10(3), 251–296; *British Journal of Educational Psychology*, 62(2), 233–246）——压低外在认知负荷，消除**分离注意效应**与**冗余效应**。
+- **Richard E. Mayer (2001/2020) & Mayer & Fiorella (2014)**：多媒体学习原则（*The Cambridge Handbook of Multimedia Learning*, 2nd ed., pp. 279–315）——**一致性**（删无关废话）、**信号提示**（突出唯一焦点）、**空间邻近**（标签紧贴对应图形）、**去冗余**。
